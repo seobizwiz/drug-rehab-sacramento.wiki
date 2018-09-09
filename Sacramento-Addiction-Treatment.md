@@ -1,4 +1,4 @@
-![The Recover Sacramento](https://www.google.com/search?biw=1920&bih=943&tbm=isch&sa=1&ei=dmyVW5-iDouH0gL_5ruAAw&q=https%3A%2F%2Fwww.therecover.com%2Fcenters%2Fcalifornia%2Fsacramento%2F&oq=https%3A%2F%2Fwww.therecover.com%2Fcenters%2Fcalifornia%2Fsacramento%2F&gs_l=img.12...2424.2424..3674...0.0..0.71.71.1......1....1j2..gws-wiz-img.sKH4ONY8LQs#imgrc=lHn4-Oqv-g19IM:)
+![The Recover Sacramento](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj84Zm3zK7dAhWoiFQKHTNfAI8QjRx6BAgBEAU&url=https%3A%2F%2Fwww.therecover.com%2Fcenters%2Fcalifornia%2Fsacramento%2F&psig=AOvVaw1Ieial5q6y2fyGLlKkkKbb&ust=1536605691224895)
 # Sacramento Drug Rehab
 
 Drug Rehabilitation Sacramento CA
